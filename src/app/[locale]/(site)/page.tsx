@@ -69,24 +69,12 @@ export default async function HomePage(): Promise<React.JSX.Element> {
               {t("eyebrow")}
             </p>
 
-            <h1 className="mt-4 text-balance font-semibold text-4xl leading-[1.1] tracking-tight sm:text-5xl">
-              {t("headline1")}{" "}
-              {/* The period is the only thing to hover; the mark takes no room until it appears. */}
-              <span className="glitch-host">
-                {t("headline2")}
-                {/* The mark sits on the period itself: the period becomes its dot. */}
-                <span className="glitch-dot">
-                  .
-                  <span className="glitch-mark" aria-hidden="true">
-                    ?
-                  </span>
-                </span>
-              </span>
+            <h1
+              className="cyber-text mt-4 font-display font-bold text-6xl text-cyber uppercase leading-none tracking-[0.1em] drop-shadow-[0_0_24px_color-mix(in_oklab,var(--color-cyber)_28%,transparent)] sm:text-7xl lg:text-8xl"
+              data-text={t("title")}
+            >
+              {t("title")}
             </h1>
-
-            <p className="mt-5 max-w-prose text-pretty text-muted-foreground leading-relaxed">
-              {t("pitch")}
-            </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <Button asChild size="lg">
@@ -101,6 +89,28 @@ export default async function HomePage(): Promise<React.JSX.Element> {
           </div>
 
           <LandingGraph seed={seed} className="w-full" />
+        </section>
+
+        {/* Pitch ----------------------------------------------------------- */}
+        <section className="border-line border-t py-12 sm:py-16">
+          <h2 className="text-balance font-semibold text-3xl leading-[1.15] tracking-tight sm:text-4xl lg:text-5xl">
+            {t("headline1")}{" "}
+            {/* The period is the only thing to hover; the mark takes no room until it appears. */}
+            <span className="glitch-host">
+              {t("headline2")}
+              {/* The mark sits on the period itself: the period becomes its dot. */}
+              <span className="glitch-dot">
+                .
+                <span className="glitch-mark" aria-hidden="true">
+                  ?
+                </span>
+              </span>
+            </span>
+          </h2>
+
+          <p className="mt-5 text-pretty text-base text-muted-foreground leading-relaxed sm:text-lg">
+            {t("pitch")}
+          </p>
         </section>
 
         {/* The three ideas the game rests on -------------------------------- */}
